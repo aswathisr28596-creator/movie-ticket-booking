@@ -1,0 +1,16 @@
+.seat-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);  /* 10 per row */
+    gap: 20px;
+    justify-content: center;
+    margin: 150px;
+}
+
+.seat-container button {
+    padding: 10px;
+    background-color: gray;
+}
+
+.seat-container button.selected {
+    background-color: red;
+}

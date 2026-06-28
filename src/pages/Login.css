@@ -1,0 +1,13 @@
+.form-label{
+    width: 100px;   /*same width for all labels*/
+    font-weight: bold;
+}
+
+/* INPUT */
+.form-input{
+    flex: 1;        /*all inputs same size*/
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+

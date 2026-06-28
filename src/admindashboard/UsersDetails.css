@@ -1,0 +1,15 @@
+.user-table td{
+    border: 2px solid black;
+}
+
+
+
+ table,td,th{
+             border: 2px solid black;
+             border-collapse: collapse;
+             width: 700px;
+             height: 30px;
+             text-align: center;
+            
+             
+        }

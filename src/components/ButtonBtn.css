@@ -1,0 +1,18 @@
+.custom-btn {
+    background-color: purple;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-btn:hover {
+    opacity: 0.9;
+}
+.custom-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
